@@ -53,6 +53,6 @@
      !https://github.com/ellsonmendesyt/dicasup/blob/main/acoes%20das%20dicas.png(CRUD DE DICAS)!
 
 MOBILE 👍🏻 
-!https://github.com/ellsonmendesyt/dicasup/blob/main/mobile-filtros.png(filtros mobile)!
-!https://github.com/ellsonmendesyt/dicasup/blob/main/mobile-home.png(login mobile)!
-!https://github.com/ellsonmendesyt/dicasup/blob/main/mobile-registrar.png(mobile cadastrar)!
+
+!https://github.com/ellsonmendesyt/dicasup/blob/main/mobile-filtros.png(filtros mobile)!  !https://github.com/ellsonmendesyt/dicasup/blob/main/mobile-home.png(login mobile)!  !https://github.com/ellsonmendesyt/dicasup/blob/main/mobile-registrar.png(mobile cadastrar)!
+
